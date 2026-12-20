@@ -1,0 +1,33 @@
+# OS and editor junk
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# web-ext
+web-ext-artifacts/
+.web-extension-id
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Test output
+tests/screenshots/
+tests_ui_out.txt
+*.log
+
+# Local scratch files
+*.tmp
+*.bak

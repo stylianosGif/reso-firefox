@@ -1,0 +1,38 @@
+{
+  "manifest_version": 3,
+  "name": "RESO — Resolution Controller",
+  "short_name": "RESO",
+  "version": "1.0.0",
+  "description": "A lightweight Firefox extension for controlling browser window and website viewport resolutions with presets and custom dimensions.",
+  "homepage_url": "https://github.com/stylianosGif/reso-firefox",
+  "icons": {
+    "16": "icons/icon-16.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "action": {
+    "default_title": "RESO — Resolution Controller",
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "48": "icons/icon-48.png",
+      "128": "icons/icon-128.png"
+    }
+  },
+  "background": {
+    "scripts": ["shared/config.js", "background.js"]
+  },
+  "permissions": ["storage", "scripting", "activeTab"],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "reso@stylianosgif.github.io",
+      "strict_min_version": "140.0",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    },
+    "gecko_android": {
+      "strict_min_version": "142.0"
+    }
+  }
+}
